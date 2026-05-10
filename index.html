@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VerdaVida | Guarderia de Plantes Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ERROR 2.4: No Skip to Content link -->
+
+    <header>
+        <nav>
+            <div class="logo">
+                <!-- ERROR 1.1: Imatge sense alt -->
+                <img src="assets/logo.png">
+            </div>
+            <ul>
+                <!-- ERROR 2.4: Tabindex incorrecte -->
+                <li><a href="#inici" tabindex="3">Inici</a></li>
+                <li><a href="#serveis" tabindex="1">Serveis</a></li>
+                <li><a href="#galeria" tabindex="4">Galeria</a></li>
+                <li><a href="#contacte" tabindex="2">Contacte</a></li>
+                <!-- ERROR 2.4: Enllaç buit -->
+                <li><a href="#" aria-label=""></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="inici">
+        <section class="hero">
+            <div class="hero-content">
+                <h1>VerdaVida</h1>
+                <p>La guarderia premium per a les teves plantes quan tu no hi ets.</p>
+                <a href="#contacte" class="btn">Reserva la teva plaça</a>
+            </div>
+        </section>
+
+        <!-- ERROR 2.3: Flaixos ràpids -->
+        <div class="flash-promo">
+            🔥 OFERTA FLASH: 50% DESCOMPTE SI RESERVES ARA! 🔥
+        </div>
+
+        <!-- ERROR 2.2: Contingut que parpelleja/mou sense control -->
+        <div class="ticker-wrap">
+            <div class="ticker">
+                Últimes places disponibles per a l'agost! --- Nova varietat de fertilitzants orgànics --- Xerrada sobre cura de suculentes dissabte vinent! ---
+            </div>
+        </div>
+
+        <section id="serveis" class="services">
+            <h2 class="section-title">Els nostres serveis</h2>
+            
+            <!-- ERROR 2.4: Salt de jerarquia d'encapçalaments (H2 -> H4) -->
+            <div class="service-grid">
+                <div class="service-card">
+                    <h4>Guarderia Completa</h4>
+                    <p>Cuidem la teva planta a les nostres instal·lacions amb llum controlada i reg automàtic.</p>
+                    <p><strong>Preu: 15€ / setmana</strong></p>
+                </div>
+                <div class="service-card">
+                    <h4>Reg a domicili</h4>
+                    <p>Ens desplacem a casa teva per mantenir el teu jardí verd i sa.</p>
+                    <p><strong>Preu: 25€ / visita</strong></p>
+                </div>
+                <div class="service-card">
+                    <h4>Urgències 24h</h4>
+                    <!-- ERROR 3.1: Jargó no explicat -->
+                    <p>Servei de SLA 99.9% Potted Node Recovery per a plantes en estat crític.</p>
+                    <p><strong>Preu: Consultar</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ERROR 3.1: Canvi d'idioma no indicat -->
+        <section style="background: var(--secondary); padding: 3rem; text-align: center;">
+            <p>Our plants are treated with the highest standards of international botanical care. We ensure every leaf is pristine.</p>
+        </section>
+
+        <section id="galeria" class="gallery">
+            <h2 class="section-title">Galeria de felicitat</h2>
+            <div class="gallery-grid">
+                <img src="assets/plant1.png" alt="Planta essent regada">
+                <img src="assets/plant2.png" alt="Prestatgeria amb plantes">
+            </div>
+        </section>
+
+        <section id="contacte" class="contact">
+            <h2 class="section-title">Contacta amb nosaltres</h2>
+            
+            <form id="registration-form">
+                <div class="form-group">
+                    <!-- ERROR 1.3: Falta de semàntica (div en lloc de label) -->
+                    <div class="label-mock">Nom Complet:</div>
+                    <input type="text" id="name" placeholder="Escriu el teu nom">
+                </div>
+
+                <div class="form-group">
+                    <div class="label-mock">Correu electrònic:</div>
+                    <!-- ERROR 3.3: Missatge d'error poc clar (simulat per JS) -->
+                    <input type="email" id="email" placeholder="correu@exemple.com">
+                </div>
+
+                <div class="form-group">
+                    <div class="label-mock">Tipus de planta:</div>
+                    <!-- ERROR 1.3: No hi ha agrupament semàntic (fieldset/legend) -->
+                    <input type="checkbox" name="type" value="interior"> Interior
+                    <input type="checkbox" name="type" value="exterior"> Exterior
+                </div>
+
+                <div class="form-group">
+                    <!-- ERROR 3.2: Canvi de context automàtic en fer focus/click -->
+                    <input type="checkbox" id="terms-trigger"> Accepto els termes i condicions (S'enviarà automàticament)
+                </div>
+
+                <!-- ERROR 4.1: ID duplicat -->
+                <button type="submit" id="btn-submit" class="btn">Enviar dades</button>
+            </form>
+            
+            <div id="form-feedback" style="margin-top: 1rem; font-weight: bold;"></div>
+        </section>
+
+        <section class="map-info" style="padding: 5rem 2rem; max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+            <div>
+                <h3>On som?</h3>
+                <p>Carrer de la Verdura, 123, 08001 Barcelona</p>
+                <p>Telèfon: +34 932 123 456</p>
+                <p>Email: hola@verdavida.cat</p>
+            </div>
+            <div style="background: #eee; height: 300px; border-radius: 20px; display: flex; align-items: center; justify-content: center;">
+                [ Mapa de Google Maps Simulat ]
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 VerdaVida Organitzadors. Tots els drets reservats.</p>
+            <!-- ERROR 1.4: Contrast insuficient -->
+            <p class="footer-text-error">Dissenyat per Alex Marin - Estudiant de DAW2</p>
+            
+            <!-- ERROR 4.1: ID duplicat -->
+            <button id="btn-submit" style="display:none">Dades secretes</button>
+
+            <!-- ERROR 1.4: Text minúscul -->
+            <p class="tiny-disclaimer">Aquesta web conté errors d'accessibilitat deliberats per a un exercici acadèmic. No s'ha de prendre com a exemple de bones pràctiques d'accessibilitat en el món real.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
